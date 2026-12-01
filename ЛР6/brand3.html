@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>«Флёр» — применение фирменного стиля</title>
+<link rel="stylesheet" href="doc.css">
+<style>
+  .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; align-items: start; }
+  .card { border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 18px 20px; margin-bottom: 24px; }
+  .card h3 { font-family: Georgia, serif; font-size: 16px; margin: 0 0 14px; }
+  .visit { width: 100%; aspect-ratio: 90 / 50; background: #FBF7F0; border: 1px solid #E5DACA; border-radius: 6px; padding: 20px 22px; display: flex; flex-direction: column; justify-content: space-between; }
+  .visit.back { background: #1E3A2B; border-color: #1E3A2B; color: #FBF7F0; justify-content: center; gap: 18px; }
+  .visit img { width: 200px; display: block; }
+  .visit .who { font-size: 12px; line-height: 1.65; color: #4a443b; }
+  .visit.back .slog { font-family: Georgia, serif; font-style: italic; font-size: 22px; color: #E7C9A0; line-height: 1.3; }
+  .icons { display: flex; align-items: center; gap: 22px; margin-bottom: 6px; }
+  .icons img { display: block; }
+  .icons div { font-size: 11.5px; color: var(--muted); }
+  .header-demo { border: 1px solid #E5DACA; border-radius: 8px; background: #FBF7F0; padding: 14px 16px; display: flex; align-items: center; gap: 16px; }
+  .header-demo img { width: 150px; display: block; }
+  .header-demo .nav { font-size: 10.5px; color: #221F1A; display: flex; gap: 9px; white-space: nowrap; }
+  .header-demo .nav span:first-child { font-weight: 600; border-bottom: 2px solid #1E3A2B; padding-bottom: 1px; }
+  .header-demo .tel { margin-left: auto; font-size: 10.5px; white-space: nowrap; font-weight: 600; color: #1E3A2B; }
+  .note { font-size: 11.5px; color: #4a443b; margin: 12px 0 0; line-height: 1.5; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="doc-head">
+    <div>
+      <div class="kicker">Практическая работа № 6 · фирменный стиль</div>
+      <h1>Применение: визитка, иконка, шапка сайта</h1>
+    </div>
+    <div class="meta">Цветочная мастерская «Флёр», Тула<br>Макеты применения собраны из тех же SVG-файлов логотипа<br>Вариант 9</div>
+  </div>
+
+  <div class="grid2">
+    <div>
+      <div class="card">
+        <h3>Визитка · лицевая сторона</h3>
+        <div class="visit">
+          <img src="logo/logo-primary.svg" alt="Логотип на визитке">
+          <div class="who">Флорист мастерской<br>+7 (4872) 55-08-14<br>Тула, ул. Ленина, 52</div>
+        </div>
+        <p class="note">90 × 50 мм. Логотип в левом верхнем углу, контакты в три строки, охранное поле не нарушено.</p>
+      </div>
+      <div class="card">
+        <h3>Визитка · оборотная сторона</h3>
+        <div class="visit back">
+          <img src="logo/logo-inverse.svg" alt="Инверсный логотип на обороте визитки" style="border-radius:4px">
+          <div class="slog">Собрано вручную,<br>привезено вовремя</div>
+        </div>
+        <p class="note">Инверсия и слоган. Слоган набран Georgia курсивом — это третья роль гарнитуры в фирменном стиле.</p>
+      </div>
+    </div>
+
+    <div>
+      <div class="card">
+        <h3>Иконка приложения и аватар</h3>
+        <div class="icons">
+          <img src="logo/sign-circle.svg" width="96" alt="Иконка 96 px">
+          <img src="logo/sign-circle.svg" width="56" alt="Иконка 56 px">
+          <img src="logo/sign-circle.svg" width="32" alt="Фавикон 32 px">
+          <div>знак в круге<br>читается до 24 px</div>
+        </div>
+        <p class="note">Круг выбран потому, что аватар в соцсетях и иконка на телефоне обрезаются по кругу: знак не теряет поля и не лишается краёв.</p>
+      </div>
+
+      <div class="card">
+        <h3>Шапка сайта</h3>
+        <div class="header-demo">
+          <img src="logo/logo-primary.svg" alt="Логотип в шапке сайта">
+          <div class="nav"><span>Каталог</span><span>Собрать букет</span><span>Свадебные</span><span>Флорист</span><span>Доставка</span></div>
+          <div class="tel">+7 (4872) 55-08-14</div>
+        </div>
+        <p class="note">В шапке используется основная горизонтальная блокировка: знак и словесный знак читаются на высоте 84 px, дескриптор остаётся различимым.</p>
+      </div>
+
+      <div class="card">
+        <h3>Чего нельзя делать</h3>
+        <p class="note" style="margin-top:0">Не растягивать и не сжимать логотип, не менять пропорции знака и словесного знака, не перекрашивать в цвета вне палитры, не добавлять тени и обводки, не ставить на пёстрый фон и не набирать «Флёр» другой гарнитурой.</p>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

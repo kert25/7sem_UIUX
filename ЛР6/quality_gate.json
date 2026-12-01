@@ -1,0 +1,64 @@
+{
+  "schema_version": 4,
+  "lab": 6,
+  "report_number": 6,
+  "status": "passed",
+  "checked_at": "2026-12-01T12:12:33Z",
+  "checks": [
+    "content_references",
+    "artifacts",
+    "report_docx",
+    "report_pdf",
+    "text_docx",
+    "report_structure",
+    "execution_evidence",
+    "evidence_binding"
+  ],
+  "warnings": [
+    "labs.6.commands.report_check не задан: смысловые проверки проекта (числа в тексте, порядок формул) не выполнялись"
+  ],
+  "files": [
+    "ЛР6/Отчет2_ЛР6.docx",
+    "ЛР6/Отчет2_ЛР6.pdf",
+    "ЛР6/text.docx"
+  ],
+  "sha256": {
+    "_context_dronova.json": "783714614bbcb0f88ae970d89f773e6fb8599fd3097bf94aa139f02668b8f47c",
+    "ЛР6/content.json": "1d64759781e4400959666321d13379f8c772e56a2039c3fd549757a03dbb670d",
+    "ЛР6/text.docx": "fc4dda0818bccf2c9362d200f925b5c0be7fd89cfb6056174eac1a238e28a0c2",
+    "ЛР6/Отчет2_ЛР6.docx": "bf7e2a734d7246bee92ed413850f5b99c6d0d36a3bc94328b949ff35e0b8e7a6",
+    "ЛР6/Отчет2_ЛР6.pdf": "cb6dd7fcdbdf67499d7be4c835cbcec8e0fa6b525b9dbad140c853ea6bccbc48"
+  },
+  "artifacts": [
+    "ЛР6/brand.html",
+    "ЛР6/brand2.html",
+    "ЛР6/brand3.html",
+    "ЛР6/content_text.json",
+    "ЛР6/doc.css",
+    "ЛР6/logo/logo-compact.svg",
+    "ЛР6/logo/logo-inverse.svg",
+    "ЛР6/logo/logo-mono.svg",
+    "ЛР6/logo/logo-primary.svg",
+    "ЛР6/logo/logo-vertical.svg",
+    "ЛР6/logo/sign-circle.svg",
+    "ЛР6/logo/sign.svg",
+    "ЛР6/screenshots/01_brand.png",
+    "ЛР6/screenshots/02_rules.png",
+    "ЛР6/screenshots/03_usage.png",
+    "ЛР6/методичка.docx"
+  ],
+  "evidence": [],
+  "gate": {
+    "min_sections": 3,
+    "min_paragraphs": 2,
+    "min_text_chars": 300,
+    "min_tables": 0,
+    "min_text_pairs": 6,
+    "min_answer_chars": 200
+  },
+  "report_size": {
+    "min_pages": 2,
+    "max_pages": null
+  },
+  "report_check": null
+}

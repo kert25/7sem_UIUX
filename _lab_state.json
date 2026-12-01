@@ -414,6 +414,155 @@
         "ЛР5/text.docx",
         "ЛР5/quality_gate.json"
       ]
+    },
+    "6": {
+      "status": "ready_for_review",
+      "directory": "ЛР6",
+      "methodical_guide": "ЛР6/методичка.docx",
+      "context": "_context_dronova.json",
+      "report": "ЛР6/Отчет2_ЛР6.docx",
+      "pdf": "ЛР6/Отчет2_ЛР6.pdf",
+      "report_number": 6,
+      "theme": "Фирменный стиль",
+      "variant": "9",
+      "deliverable": {
+        "kind": "single",
+        "paths": [
+          "ЛР6/Отчет_ЛР6.docx",
+          "ЛР6/logo/logo-primary.svg",
+          "ЛР6/screenshots/01_brand.png"
+        ]
+      },
+      "notes": [
+        "Номер работы — 6 по порядку файлов; в самой методичке «Практическая работа 6.docx» напечатано «Лабораторная работа № 5» — это опечатка составителя, файлы 7–9 нумерованы верно.",
+        "Логотип — развитие знака из шапки макета ЛР5: тот же мотив (бутон и веточки), но с конструкцией на сетке 24 × 24, дескриптором, четырьмя блокировками и тремя цветовыми вариантами.",
+        "Слоган «Собрано вручную, привезено вовремя» выбран вместо лозунгов с оценками: два проверяемых обещания — ручная сборка и доставка за два часа.",
+        "Файлы логотипа — SVG в ЛР6/logo; текст внутри оставлен редактируемым с явной гарнитурой Georgia, чтобы название правилось без перерисовки знака.",
+        "Доски brand.html, brand2.html, brand3.html собраны из этих же SVG и сняты capture_cdp.js; шапка сайта на доске — макет применения, а не снимок прототипа."
+      ],
+      "next_step": "Собрать отчёт, конспект и PDF, пройти quality gate",
+      "commands": {
+        "build_report": "<lab-works skill>/scripts/lab_runner.py --root . --lab 6 --action build-report",
+        "build_text": "<lab-works skill>/scripts/lab_runner.py --root . --lab 6 --action build-text",
+        "build_pdf": "<lab-works skill>/scripts/lab_runner.py --root . --lab 6 --action build-pdf",
+        "quality_gate": "<lab-works skill>/scripts/lab_runner.py --root . --lab 6 --action quality-gate",
+        "prepare_report": "<lab-works skill>/scripts/lab_runner.py --root . --lab 6 --action prepare-report"
+      },
+      "command_templates": {
+        "board_capture": "node <lab-works skill>/scripts/capture_cdp.js --file ЛР6/brand.html --out ЛР6/screenshots/01_brand.png --size 1440,600 --wait 2000 --full-page"
+      },
+      "tooling": {
+        "report_inspector": "bundled:inspect_docx",
+        "report_runner": "bundled:lab_runner",
+        "browser_harness": "bundled:capture_cdp"
+      },
+      "artifacts": [
+        "ЛР6/методичка.docx",
+        "ЛР6/doc.css",
+        "ЛР6/brand.html",
+        "ЛР6/brand2.html",
+        "ЛР6/brand3.html",
+        "ЛР6/content.json",
+        "ЛР6/content_text.json",
+        "ЛР6/logo/sign.svg",
+        "ЛР6/logo/sign-circle.svg",
+        "ЛР6/logo/logo-primary.svg",
+        "ЛР6/logo/logo-vertical.svg",
+        "ЛР6/logo/logo-compact.svg",
+        "ЛР6/logo/logo-mono.svg",
+        "ЛР6/logo/logo-inverse.svg",
+        "ЛР6/screenshots/01_brand.png",
+        "ЛР6/screenshots/02_rules.png",
+        "ЛР6/screenshots/03_usage.png",
+        "ЛР6/Отчет_ЛР6.docx",
+        "ЛР6/Отчет_ЛР6.pdf",
+        "ЛР6/Отчет2_ЛР6.docx",
+        "ЛР6/Отчет2_ЛР6.pdf",
+        "ЛР6/text.docx",
+        "ЛР6/quality_gate.json"
+      ]
+    },
+    "7": {
+      "status": "ready_for_review",
+      "directory": "ЛР7",
+      "methodical_guide": "ЛР7/методичка.docx",
+      "context": "_context_dronova.json",
+      "report": "ЛР7/Отчет2_ЛР7.docx",
+      "pdf": "ЛР7/Отчет2_ЛР7.pdf",
+      "report_number": 7,
+      "theme": "Вёрстка сайта",
+      "variant": "9",
+      "deliverable": {
+        "kind": "single",
+        "paths": [
+          "ЛР7/Отчет_ЛР7.docx",
+          "ЛР7/index.html",
+          "ЛР7/auth.html"
+        ]
+      },
+      "notes": [
+        "Сайт ЛР7 — копия интерактивного прототипа из ЛР4: так прототип остаётся частью макета, а ЛР7 развивает его (логотип файлом, поиск, авторизация, «Назад», «Наверх», бургер).",
+        "Логотип подключён файлами из ЛР6 через <picture>: на телефоне подставляется компактная версия без дескриптора, без скриптов.",
+        "Авторизация — учебная: пользователи в localStorage, письмо не отправляется, есть демо-аккаунт blocked@fleur.ru (пароль 123456) для сценария «заблокирован». Ограничение написано в форме и в отчёте.",
+        "Кнопка «Наверх» сделана постоянно видимой: скрытие по scroll-событию не удалось проверить в headless-браузере (события прокрутки не доставлялись), а зависящее от них поведение на защите непроверяемо.",
+        "Найдены и исправлены два дефекта адаптива из прототипа: меню исчезало на ширине до 640 px (добавлен бургер) и подвал растягивал страницу до 721 px (теперь одна колонка)."
+      ],
+      "next_step": "Собрать отчёт, конспект и PDF, пройти quality gate",
+      "commands": {
+        "build_report": "<lab-works skill>/scripts/lab_runner.py --root . --lab 7 --action build-report",
+        "build_text": "<lab-works skill>/scripts/lab_runner.py --root . --lab 7 --action build-text",
+        "build_pdf": "<lab-works skill>/scripts/lab_runner.py --root . --lab 7 --action build-pdf",
+        "quality_gate": "<lab-works skill>/scripts/lab_runner.py --root . --lab 7 --action quality-gate",
+        "prepare_report": "<lab-works skill>/scripts/lab_runner.py --root . --lab 7 --action prepare-report"
+      },
+      "command_templates": {
+        "state_capture": "node <lab-works skill>/scripts/cdp.js run --port 9223 --file ЛР7/auth.html --wait 1400 --eval \"<js>\" --wait 500 --shot <png>",
+        "board_capture": "node <lab-works skill>/scripts/capture_cdp.js --file ЛР7/mobile.html --out ЛР7/screenshots/10_mobile_board.png --size 1440,600 --wait 2000 --full-page"
+      },
+      "tooling": {
+        "report_inspector": "bundled:inspect_docx",
+        "report_runner": "bundled:lab_runner",
+        "browser_harness": "bundled:cdp"
+      },
+      "artifacts": [
+        "ЛР7/методичка.docx",
+        "ЛР7/doc.css",
+        "ЛР7/mobile.html",
+        "ЛР7/index.html",
+        "ЛР7/catalog.html",
+        "ЛР7/constructor.html",
+        "ЛР7/wedding.html",
+        "ЛР7/florist.html",
+        "ЛР7/delivery.html",
+        "ЛР7/auth.html",
+        "ЛР7/site.css",
+        "ЛР7/site.js",
+        "ЛР7/content.json",
+        "ЛР7/content_text.json",
+        "ЛР7/logo/sign.svg",
+        "ЛР7/logo/sign-circle.svg",
+        "ЛР7/logo/logo-primary.svg",
+        "ЛР7/logo/logo-vertical.svg",
+        "ЛР7/logo/logo-compact.svg",
+        "ЛР7/logo/logo-mono.svg",
+        "ЛР7/logo/logo-inverse.svg",
+        "ЛР7/screenshots/01_home.png",
+        "ЛР7/screenshots/02_auth_login.png",
+        "ЛР7/screenshots/03_auth_errors.png",
+        "ЛР7/screenshots/04_auth_success.png",
+        "ЛР7/screenshots/05_catalog_search.png",
+        "ЛР7/screenshots/06_catalog_empty.png",
+        "ЛР7/screenshots/07_constructor.png",
+        "ЛР7/screenshots/08_mobile_menu.png",
+        "ЛР7/screenshots/09_delivery.png",
+        "ЛР7/screenshots/10_mobile_board.png",
+        "ЛР7/Отчет_ЛР7.docx",
+        "ЛР7/Отчет_ЛР7.pdf",
+        "ЛР7/Отчет2_ЛР7.docx",
+        "ЛР7/Отчет2_ЛР7.pdf",
+        "ЛР7/text.docx",
+        "ЛР7/quality_gate.json"
+      ]
     }
   }
 }

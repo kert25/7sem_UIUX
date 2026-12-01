@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>ЛР7 — мобильная навигация</title>
+<link rel="stylesheet" href="doc.css">
+<style>
+  .wrap { display: grid; grid-template-columns: 420px 1fr; gap: 46px; align-items: start; }
+  .frame { border: 2px solid var(--ink); border-radius: 26px; padding: 9px; background: #fff; width: 396px; }
+  .frame img { width: 100%; display: block; border-radius: 18px; }
+  .cap { font-size: 12px; color: var(--muted); margin-top: 12px; text-align: center; }
+  .list { display: grid; gap: 14px; }
+  .item { border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 14px 16px; }
+  .item b { display: block; font-family: Georgia, serif; font-size: 15px; margin-bottom: 4px; }
+  .item span { font-size: 12px; color: #4a443b; line-height: 1.5; }
+  .item code { font-family: Consolas, monospace; font-size: 11px; color: var(--terra); }
+  .note { border: 1px dashed var(--line); border-radius: 12px; padding: 14px 16px; background: #fff; font-size: 12px; color: #4a443b; line-height: 1.55; }
+  .note b { color: var(--terra); font-size: 11px; letter-spacing: .1em; text-transform: uppercase; display: block; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="doc-head">
+    <div>
+      <div class="kicker">Практическая работа № 7 · вёрстка сайта</div>
+      <h1>Мобильная навигация: кнопка-бургер и меню</h1>
+    </div>
+    <div class="meta">Ширина окна 496 px, брейкпоинт 640 px<br>Каталог с открытым меню<br>Вариант 9</div>
+  </div>
+
+  <div class="wrap">
+    <div>
+      <div class="frame"><img src="screenshots/08_mobile_menu.png" alt="Мобильная шапка с открытым меню"></div>
+      <div class="cap">Меню открыто по нажатию на бургер: пять разделов, каталог раскрывается отдельно</div>
+    </div>
+
+    <div class="list">
+      <div class="item"><b>Кнопка-бургер</b><span>Появляется на ширине до 640 px, где горизонтальное меню не помещается. Состояние хранится в атрибуте <code>aria-expanded</code>, поэтому скринридер сообщает, открыто меню или нет.</span></div>
+      <div class="item"><b>Закрытие тремя способами</b><span>По повторному нажатию, по щелчку вне меню и по клавише <code>Esc</code>. Это важно для тех, кто работает с клавиатуры: меню не «залипает» открытым.</span></div>
+      <div class="item"><b>Компактный логотип</b><span>В шапке на телефоне показывается версия без дескриптора: подпись «цветочная мастерская» в 34 пикселя высоты не читается. Переключение делает <code>&lt;picture&gt;</code> по медиазапросу, без скриптов.</span></div>
+      <div class="item"><b>Кнопка «Наверх»</b><span>Круглая кнопка в правом нижнем углу есть на всех страницах и на телефоне уменьшается до 44 px — минимального размера, удобного для нажатия пальцем.</span></div>
+      <div class="note"><b>Что было исправлено</b>В исходном макете на телефоне меню просто исчезало: разделы оставались доступны только по ссылкам из подвала. Кроме того, подвал оставался четырёхколоночным и растягивал страницу до 721 px при ширине экрана 496 px. Оба дефекта закрыты: бургер появился, подвал на ширине до 640 px складывается в одну колонку.</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

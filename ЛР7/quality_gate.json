@@ -1,0 +1,78 @@
+{
+  "schema_version": 4,
+  "lab": 7,
+  "report_number": 7,
+  "status": "passed",
+  "checked_at": "2026-12-01T12:35:42Z",
+  "checks": [
+    "content_references",
+    "artifacts",
+    "report_docx",
+    "report_pdf",
+    "text_docx",
+    "report_structure",
+    "execution_evidence",
+    "evidence_binding"
+  ],
+  "warnings": [
+    "labs.7.commands.report_check не задан: смысловые проверки проекта (числа в тексте, порядок формул) не выполнялись"
+  ],
+  "files": [
+    "ЛР7/Отчет2_ЛР7.docx",
+    "ЛР7/Отчет2_ЛР7.pdf",
+    "ЛР7/text.docx"
+  ],
+  "sha256": {
+    "_context_dronova.json": "783714614bbcb0f88ae970d89f773e6fb8599fd3097bf94aa139f02668b8f47c",
+    "ЛР7/content.json": "f92193cec4b581f15d2e9002c77c92a0a293c75146fdbf3c43a6394081222863",
+    "ЛР7/text.docx": "2d8fca109bbd39e87349877c8f82c94b5e8c4beed3820b0594b934d19e3898bf",
+    "ЛР7/Отчет2_ЛР7.docx": "980c5b9b8bda2e45644673797009380c3e317535e01dad46174217e55e9241c3",
+    "ЛР7/Отчет2_ЛР7.pdf": "aa8f88bf8251c10077a47a48464a5e57b1649b8bbc46f9698c24698e3b055185"
+  },
+  "artifacts": [
+    "ЛР7/auth.html",
+    "ЛР7/catalog.html",
+    "ЛР7/constructor.html",
+    "ЛР7/content_text.json",
+    "ЛР7/delivery.html",
+    "ЛР7/doc.css",
+    "ЛР7/florist.html",
+    "ЛР7/index.html",
+    "ЛР7/logo/logo-compact.svg",
+    "ЛР7/logo/logo-inverse.svg",
+    "ЛР7/logo/logo-mono.svg",
+    "ЛР7/logo/logo-primary.svg",
+    "ЛР7/logo/logo-vertical.svg",
+    "ЛР7/logo/sign-circle.svg",
+    "ЛР7/logo/sign.svg",
+    "ЛР7/mobile.html",
+    "ЛР7/screenshots/01_home.png",
+    "ЛР7/screenshots/02_auth_login.png",
+    "ЛР7/screenshots/03_auth_errors.png",
+    "ЛР7/screenshots/04_auth_success.png",
+    "ЛР7/screenshots/05_catalog_search.png",
+    "ЛР7/screenshots/06_catalog_empty.png",
+    "ЛР7/screenshots/07_constructor.png",
+    "ЛР7/screenshots/08_mobile_menu.png",
+    "ЛР7/screenshots/09_delivery.png",
+    "ЛР7/screenshots/10_mobile_board.png",
+    "ЛР7/site.css",
+    "ЛР7/site.js",
+    "ЛР7/wedding.html",
+    "ЛР7/методичка.docx"
+  ],
+  "evidence": [],
+  "gate": {
+    "min_sections": 3,
+    "min_paragraphs": 2,
+    "min_text_chars": 300,
+    "min_tables": 0,
+    "min_text_pairs": 6,
+    "min_answer_chars": 200
+  },
+  "report_size": {
+    "min_pages": 2,
+    "max_pages": null
+  },
+  "report_check": null
+}

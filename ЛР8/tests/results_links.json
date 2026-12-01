@@ -1,0 +1,16 @@
+{
+  "pages": [
+    "index.html",
+    "catalog.html",
+    "constructor.html",
+    "wedding.html",
+    "florist.html",
+    "delivery.html",
+    "auth.html"
+  ],
+  "page_count": 7,
+  "local_links_checked": 193,
+  "broken": [],
+  "external_skipped": 0,
+  "status": "PASS"
+}

@@ -1,0 +1,157 @@
+{
+  "url": "https://tsput.ru/",
+  "title": "Тульский государственный педагогический университет им. Л.Н. Толстого",
+  "lang": "ru",
+  "counts": {
+    "headings": 7,
+    "h1": 1,
+    "headingSkips": 0,
+    "landmarks": {
+      "header": 0,
+      "nav": 0,
+      "main": 0,
+      "footer": 0
+    },
+    "skipLinks": 0,
+    "images": 29,
+    "imagesWithoutAlt": 1,
+    "links": 466,
+    "linksEmpty": 64,
+    "linksVague": 0,
+    "fields": 14,
+    "fieldsUnlabeled": 9,
+    "buttons": 19,
+    "buttonsEmpty": 0,
+    "textChecked": 243,
+    "contrastViolations": 37,
+    "focusable": 219,
+    "focusNoIndicator": 25,
+    "negativeTabindex": 59,
+    "zoomOverflow": 52,
+    "zoomBase": 0
+  },
+  "problems": [
+    {
+      "kind": "semantics",
+      "detail": "нет ориентира main",
+      "wcag": "1.3.6"
+    },
+    {
+      "kind": "semantics",
+      "detail": "нет ориентира nav",
+      "wcag": "1.3.6"
+    },
+    {
+      "kind": "semantics",
+      "detail": "нет ссылки «перейти к содержимому»",
+      "wcag": "2.4.1"
+    },
+    {
+      "kind": "images",
+      "detail": "img без атрибута alt: tes/new-design/static/assets/images/index/bottom_picture.png",
+      "wcag": "1.1.1"
+    },
+    {
+      "kind": "links",
+      "detail": "ссылка без доступного имени: https://lkstud.tsput.ru",
+      "wcag": "2.4.4"
+    },
+    {
+      "kind": "links",
+      "detail": "ссылка без доступного имени: https://vk.com/tsput",
+      "wcag": "2.4.4"
+    },
+    {
+      "kind": "links",
+      "detail": "ссылка без доступного имени: https://rutube.ru/channel/23780723/",
+      "wcag": "2.4.4"
+    },
+    {
+      "kind": "links",
+      "detail": "ссылка без доступного имени: https://dzen.ru/id/625d63201d7bed22bdcfbc0e",
+      "wcag": "2.4.4"
+    },
+    {
+      "kind": "forms",
+      "detail": "полей без подписи: 9",
+      "wcag": "3.3.2"
+    },
+    {
+      "kind": "contrast",
+      "detail": "элементов с контрастом ниже нормы: 37 (худший 3.75:1 при норме 4.5:1)",
+      "wcag": "1.4.3"
+    },
+    {
+      "kind": "keyboard",
+      "detail": "элементов без видимого индикатора фокуса: 25 из 30 проверенных",
+      "wcag": "2.4.7"
+    },
+    {
+      "kind": "keyboard",
+      "detail": "интерактивных элементов с tabindex=-1: 59",
+      "wcag": "2.1.1"
+    },
+    {
+      "kind": "zoom",
+      "detail": "при масштабе 200 % появляется горизонтальная прокрутка: 52 px",
+      "wcag": "1.4.4"
+    }
+  ],
+  "contrastExamples": [
+    {
+      "ratio": 3.75,
+      "need": 4.5,
+      "size": 14,
+      "color": "rgb(128, 128, 128)",
+      "background": "rgb(249,249,249)",
+      "text": "20.03.2024 г."
+    },
+    {
+      "ratio": 3.75,
+      "need": 4.5,
+      "size": 14,
+      "color": "rgb(128, 128, 128)",
+      "background": "rgb(249,249,249)",
+      "text": "15.03.2024 г."
+    },
+    {
+      "ratio": 3.75,
+      "need": 4.5,
+      "size": 14,
+      "color": "rgb(128, 128, 128)",
+      "background": "rgb(249,249,249)",
+      "text": "13.03.2024 г."
+    },
+    {
+      "ratio": 3.75,
+      "need": 4.5,
+      "size": 14,
+      "color": "rgb(128, 128, 128)",
+      "background": "rgb(249,249,249)",
+      "text": "18.09.2026 г."
+    },
+    {
+      "ratio": 3.75,
+      "need": 4.5,
+      "size": 14,
+      "color": "rgb(128, 128, 128)",
+      "background": "rgb(249,249,249)",
+      "text": "16.11.2024 г."
+    },
+    {
+      "ratio": 3.75,
+      "need": 4.5,
+      "size": 14,
+      "color": "rgb(128, 128, 128)",
+      "background": "rgb(249,249,249)",
+      "text": "09.10.2024 г."
+    }
+  ],
+  "focusExamples": [
+    "A «»",
+    "A «Версия для слабовидящих»",
+    "INPUT «»",
+    "INPUT «»",
+    "A «»"
+  ]
+}

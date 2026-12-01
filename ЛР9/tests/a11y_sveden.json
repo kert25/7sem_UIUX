@@ -1,0 +1,113 @@
+{
+  "url": "https://tsput.ru/sveden/",
+  "title": "Сведения об образовательной организации ТГПУ им. Л.Н.Толстого",
+  "lang": "ru",
+  "counts": {
+    "headings": 1,
+    "h1": 1,
+    "headingSkips": 0,
+    "landmarks": {
+      "header": 0,
+      "nav": 1,
+      "main": 0,
+      "footer": 0
+    },
+    "skipLinks": 0,
+    "images": 4,
+    "imagesWithoutAlt": 0,
+    "links": 126,
+    "linksEmpty": 14,
+    "linksVague": 0,
+    "fields": 7,
+    "fieldsUnlabeled": 4,
+    "buttons": 2,
+    "buttonsEmpty": 0,
+    "textChecked": 49,
+    "contrastViolations": 3,
+    "focusable": 63,
+    "focusNoIndicator": 21,
+    "negativeTabindex": 0,
+    "zoomOverflow": 0,
+    "zoomBase": 0
+  },
+  "problems": [
+    {
+      "kind": "semantics",
+      "detail": "нет ориентира main",
+      "wcag": "1.3.6"
+    },
+    {
+      "kind": "semantics",
+      "detail": "нет ссылки «перейти к содержимому»",
+      "wcag": "2.4.1"
+    },
+    {
+      "kind": "links",
+      "detail": "ссылка без доступного имени: https://lkstud.tsput.ru",
+      "wcag": "2.4.4"
+    },
+    {
+      "kind": "links",
+      "detail": "ссылка без доступного имени: https://vk.com/tsput",
+      "wcag": "2.4.4"
+    },
+    {
+      "kind": "links",
+      "detail": "ссылка без доступного имени: https://rutube.ru/channel/23780723/",
+      "wcag": "2.4.4"
+    },
+    {
+      "kind": "links",
+      "detail": "ссылка без доступного имени: https://dzen.ru/id/625d63201d7bed22bdcfbc0e",
+      "wcag": "2.4.4"
+    },
+    {
+      "kind": "forms",
+      "detail": "полей без подписи: 4",
+      "wcag": "3.3.2"
+    },
+    {
+      "kind": "contrast",
+      "detail": "элементов с контрастом ниже нормы: 3 (худший 3.75:1 при норме 4.5:1)",
+      "wcag": "1.4.3"
+    },
+    {
+      "kind": "keyboard",
+      "detail": "элементов без видимого индикатора фокуса: 21 из 30 проверенных",
+      "wcag": "2.4.7"
+    }
+  ],
+  "contrastExamples": [
+    {
+      "ratio": 3.75,
+      "need": 4.5,
+      "size": 16,
+      "color": "rgb(128, 128, 128)",
+      "background": "rgb(249,249,249)",
+      "text": "Федеральное государственное бюджетное об"
+    },
+    {
+      "ratio": 3.75,
+      "need": 4.5,
+      "size": 22,
+      "color": "rgb(128, 128, 128)",
+      "background": "rgb(249,249,249)",
+      "text": "Меню"
+    },
+    {
+      "ratio": 3.75,
+      "need": 4.5,
+      "size": 22,
+      "color": "rgb(128, 128, 128)",
+      "background": "rgb(249,249,249)",
+      "text": "Информационные ресурсы"
+    }
+  ],
+  "focusExamples": [
+    "A «»",
+    "A «Версия для слабовидящих»",
+    "INPUT «»",
+    "INPUT «»",
+    "A «»"
+  ]
+}

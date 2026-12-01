@@ -1,0 +1,60 @@
+{
+  "schema_version": 4,
+  "lab": 9,
+  "report_number": 9,
+  "status": "passed",
+  "checked_at": "2026-12-01T12:45:16Z",
+  "checks": [
+    "content_references",
+    "artifacts",
+    "report_docx",
+    "report_pdf",
+    "text_docx",
+    "report_structure",
+    "execution_evidence",
+    "evidence_binding"
+  ],
+  "warnings": [
+    "labs.9.commands.report_check не задан: смысловые проверки проекта (числа в тексте, порядок формул) не выполнялись"
+  ],
+  "files": [
+    "ЛР9/Отчет2_ЛР9.docx",
+    "ЛР9/Отчет2_ЛР9.pdf",
+    "ЛР9/text.docx"
+  ],
+  "sha256": {
+    "_context_dronova.json": "783714614bbcb0f88ae970d89f773e6fb8599fd3097bf94aa139f02668b8f47c",
+    "ЛР9/content.json": "cfec343a7aed436cbda2faf50ee5f0dbb70314a4f3ebb91362d37a3383c3d439",
+    "ЛР9/text.docx": "40e336a2ab4ecd658b45123d9d3229d10f4e1d842a9938029e10ed264270bc01",
+    "ЛР9/Отчет2_ЛР9.docx": "8e078908f4576993292ee914312933b9f426bc787bad060acb9c33594a3f2379",
+    "ЛР9/Отчет2_ЛР9.pdf": "e17bcd9a355d715b814faa483059773c64bc96970bf4fad60ceb84fa2de7f99d"
+  },
+  "artifacts": [
+    "ЛР9/content_text.json",
+    "ЛР9/screenshots/01_home.png",
+    "ЛР9/screenshots/02_abitur.png",
+    "ЛР9/tests/a11y.js",
+    "ЛР9/tests/a11y_abitur.json",
+    "ЛР9/tests/a11y_home.json",
+    "ЛР9/tests/a11y_kontakty.json",
+    "ЛР9/tests/a11y_sveden.json",
+    "ЛР9/tests/save_result.py",
+    "ЛР9/Отчет_ЛР9.docx",
+    "ЛР9/Отчет_ЛР9.pdf",
+    "ЛР9/методичка.docx"
+  ],
+  "evidence": [],
+  "gate": {
+    "min_sections": 3,
+    "min_paragraphs": 2,
+    "min_text_chars": 300,
+    "min_tables": 0,
+    "min_text_pairs": 6,
+    "min_answer_chars": 200
+  },
+  "report_size": {
+    "min_pages": 2,
+    "max_pages": null
+  },
+  "report_check": null
+}

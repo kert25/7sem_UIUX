@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Мобильная версия макета — Флёр</title>
+<link rel="stylesheet" href="doc.css">
+<style>
+  .phones { display: flex; gap: 40px; justify-content: center; align-items: flex-start; margin-top: 6px; }
+  .phone { width: 390px; }
+  .frame { border: 2px solid var(--ink); border-radius: 26px; padding: 9px; background: #fff; }
+  .frame img { width: 100%; display: block; border-radius: 18px; }
+  .phone .cap { text-align: center; font-size: 12px; margin-top: 12px; color: #4a443b; }
+  .phone .cap b { display: block; font-family: Georgia, serif; font-size: 14px; color: var(--ink); margin-bottom: 2px; }
+  .rules { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 26px; }
+  .rule { border: 1px solid var(--line); border-radius: 10px; background: #fff; padding: 12px 14px; }
+  .rule b { font-size: 11px; letter-spacing: .1em; text-transform: uppercase; color: var(--terra); display: block; margin-bottom: 5px; }
+  .rule span { font-size: 11.5px; color: #4a443b; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="doc-head">
+    <div>
+      <div class="kicker">Практическая работа № 5 · дизайн макета</div>
+      <h1>Мобильная версия макета</h1>
+    </div>
+    <div class="meta">«Флёр», цветочная мастерская, Тула<br>Ширина окна 390 px, брейкпоинты 1080 и 640 px<br>Три страницы из шести · Вариант 9</div>
+  </div>
+
+  <p class="note">Кадры сняты с того же макета при ширине окна 390 пикселей: срабатывает второй брейкпоинт, колонки складываются в одну, панель итога встаёт под список цветов.</p>
+
+  <div class="phones">
+    <div class="phone">
+      <div class="frame"><img src="_shots/m_home.png" alt="Главная страница на телефоне"></div>
+      <div class="cap"><b>Главная</b>герой в одну колонку, кнопки на всю ширину</div>
+    </div>
+    <div class="phone">
+      <div class="frame"><img src="_shots/m_catalog.png" alt="Каталог на телефоне"></div>
+      <div class="cap"><b>Каталог</b>фильтры встают над сеткой товаров</div>
+    </div>
+    <div class="phone">
+      <div class="frame"><img src="_shots/m_constructor.png" alt="Конструктор на телефоне"></div>
+      <div class="cap"><b>Конструктор</b>шаги в строку, итог под составом</div>
+    </div>
+  </div>
+
+  <div class="rules">
+    <div class="rule"><b>Контейнер</b><span>1240 px на десктопе; до 1080 px — две колонки; до 640 px — одна.</span></div>
+    <div class="rule"><b>Типографика</b><span>H1: 58 → 44 → 34 px; пара шрифтов и межстрочный интервал сохраняются.</span></div>
+    <div class="rule"><b>Кнопки</b><span>высота 52 px — выше минимальных 44 px, удобных для касания.</span></div>
+    <div class="rule"><b>Меню</b><span>пять разделов не влезают в строку: до 640 px горизонтальное меню скрыто, его место займёт кнопка-бургер в вёрстке.</span></div>
+  </div>
+</div>
+</body>
+</html>

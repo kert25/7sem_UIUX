@@ -244,13 +244,13 @@
       "notes": [
         "Макет собран в Figma Desktop 126.11.9 плагином Fleur Builder: страницы «01 Макет» (6 экранов), «02 Разметка» (3 листа), «03 Карта сайта», «04 Дизайн-система»; плагин создаёт цветовые и текстовые стили.",
         "Кадры выгружены самим плагином через frame.exportAsync на локальный приёмник _figma/export_server.mjs; исходники кадров — _figma/figma_export, копии под именами рисунков — ЛР4/screenshots.",
-        "Интерактивный HTML/CSS-прототип (index.html и др.) остаётся для проверки поведения элементов; в отчёте рисунки 8 и 13 — состояния прототипа, остальные 11 — кадры Figma.",
+        "Интерактивный HTML/CSS-прототип (index.html и др.) остаётся для проверки поведения элементов; в отчёте ЛР4 — только кадры разметки, цветные экраны перенесены в ЛР5.",
         "URL файла Figma в отчёте не приводится: файл лежит в Drafts аккаунта, доступ по ссылке не настраивался.",
         "Иллюстрации букетов — стилизованные векторы из генератора site.js; на реальном сайте на их месте будут фотографии.",
         "Плагин собирается из _figma/plugin/parts скриптом _figma/build_plugin.mjs; прогон на моке — _figma/mock_figma.mjs (проверяет только логику, вёрстку смотреть в Figma).",
-        "Кадры Figma выше 2100 px по высоте не влезают на страницу целиком — в отчёт они идут двумя частями (верхняя/нижняя); нижняя полоса-подвал снята отдельным кадром."
+        "ЛР4 урезана до шаблона: дизайн-система и шесть цветных экранов перенесены в ЛР5, подвал и меню — в ЛР7; отчёт стал 10 страниц с четырьмя рисунками разметки."
       ],
-      "next_step": "Отчёт собран по кадрам Figma, quality gate пройден; ждём проверки пользователя.",
+      "next_step": "Отчёт урезан до шаблона, гейт пройден; дальше ЛР6",
       "commands": {
         "build_plugin": "node ЛР4/_figma/build_plugin.mjs",
         "mock_check": "node ЛР4/_figma/mock_figma.mjs",
@@ -337,6 +337,83 @@
         ],
         "warnings": []
       }
+    },
+    "5": {
+      "status": "ready_for_review",
+      "directory": "ЛР5",
+      "methodical_guide": "ЛР5/методичка.docx",
+      "context": "_context_dronova.json",
+      "report": "ЛР5/Отчет2_ЛР5.docx",
+      "pdf": "ЛР5/Отчет2_ЛР5.pdf",
+      "report_number": 5,
+      "theme": "Разработка дизайна макета сайта",
+      "variant": "9",
+      "deliverable": {
+        "kind": "single",
+        "paths": [
+          "ЛР5/Отчет_ЛР5.docx",
+          "ЛР5/screenshots/14_pairs.png",
+          "ЛР5/screenshots/16_structure.png"
+        ]
+      },
+      "notes": [
+        "Разделение с ЛР4: в ЛР4 остаются карта сайта, разметка трёх экранов и элементы взаимодействия; в ЛР5 переходят цветные экраны, дизайн-система, мобильная версия и логическая структура.",
+        "Новые кадры ЛР5 собраны досками pairs.html, mobile.html и structure.html (doc.css скопирован из ЛР4); кадры сняты capture_cdp.js при ширине 1440 px.",
+        "Мобильные снимки сняты с живого прототипа при окне 390 px (масштаб Windows 150 %, поэтому PNG 617 px по ширине); исходники — ЛР5/_shots.",
+        "Найденное ограничение прототипа: на ширине до 640 px горизонтальное меню скрыто, кнопки-бургера нет; закрывается в ЛР7 и упомянуто в выводе ЛР5."
+      ],
+      "next_step": "ЛР5 сдана в двух комплектах, гейт пройден; ждём проверки пользователя",
+      "commands": {
+        "build_report": "<lab-works skill>/scripts/lab_runner.py --root . --lab 5 --action build-report",
+        "build_text": "<lab-works skill>/scripts/lab_runner.py --root . --lab 5 --action build-text",
+        "build_pdf": "<lab-works skill>/scripts/lab_runner.py --root . --lab 5 --action build-pdf",
+        "quality_gate": "<lab-works skill>/scripts/lab_runner.py --root . --lab 5 --action quality-gate",
+        "prepare_report": "<lab-works skill>/scripts/lab_runner.py --root . --lab 5 --action prepare-report"
+      },
+      "command_templates": {
+        "board_capture": "node <lab-works skill>/scripts/capture_cdp.js --file ЛР5/pairs.html --out ЛР5/screenshots/14_pairs.png --size 1440,600 --wait 2000 --full-page",
+        "page_capture": "node <lab-works skill>/scripts/capture_cdp.js --file ЛР4/index.html --out ЛР5/_shots/m_home.png --size 390,844 --wait 1500 --no-headless"
+      },
+      "tooling": {
+        "report_inspector": "bundled:inspect_docx",
+        "report_runner": "bundled:lab_runner",
+        "browser_harness": "bundled:capture_cdp"
+      },
+      "artifacts": [
+        "ЛР5/методичка.docx",
+        "ЛР5/doc.css",
+        "ЛР5/pairs.html",
+        "ЛР5/mobile.html",
+        "ЛР5/structure.html",
+        "ЛР5/content.json",
+        "ЛР5/content_text.json",
+        "ЛР5/screenshots/02_style.png",
+        "ЛР5/screenshots/03_wire_home.png",
+        "ЛР5/screenshots/04_wire_constructor.png",
+        "ЛР5/screenshots/06_home_1.png",
+        "ЛР5/screenshots/06_home_2.png",
+        "ЛР5/screenshots/07_catalog.png",
+        "ЛР5/screenshots/08_catalog_filters.png",
+        "ЛР5/screenshots/09_constructor.png",
+        "ЛР5/screenshots/11_delivery_1.png",
+        "ЛР5/screenshots/11_delivery_2.png",
+        "ЛР5/screenshots/12_wedding_1.png",
+        "ЛР5/screenshots/12_wedding_2.png",
+        "ЛР5/screenshots/13_florist_1.png",
+        "ЛР5/screenshots/13_florist_2.png",
+        "ЛР5/screenshots/14_pairs.png",
+        "ЛР5/screenshots/15_mobile.png",
+        "ЛР5/screenshots/16_structure.png",
+        "ЛР5/_shots/m_home.png",
+        "ЛР5/_shots/m_catalog.png",
+        "ЛР5/_shots/m_constructor.png",
+        "ЛР5/Отчет_ЛР5.docx",
+        "ЛР5/Отчет_ЛР5.pdf",
+        "ЛР5/Отчет2_ЛР5.docx",
+        "ЛР5/Отчет2_ЛР5.pdf",
+        "ЛР5/text.docx",
+        "ЛР5/quality_gate.json"
+      ]
     }
   }
 }

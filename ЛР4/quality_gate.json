@@ -3,7 +3,7 @@
   "lab": 4,
   "report_number": 4,
   "status": "passed",
-  "checked_at": "2026-11-23T12:43:08Z",
+  "checked_at": "2026-12-01T12:05:10Z",
   "checks": [
     "content_references",
     "artifacts",
@@ -24,10 +24,10 @@
   ],
   "sha256": {
     "_context_dronova.json": "783714614bbcb0f88ae970d89f773e6fb8599fd3097bf94aa139f02668b8f47c",
-    "ЛР4/content.json": "e89a0b3ba4fbbb05fcd089cdd362d6f70acd3484cd52a5450c67b47a433ec1d4",
-    "ЛР4/text.docx": "b2e9c4219e8404c2325acb14b4d0bdb2c711d7bb33efdc4322e5d5e1b0f49af5",
-    "ЛР4/Отчет2_ЛР4.docx": "58e702fa53ce861bd76cb5cc077f72743ac423bbf5204ac426f33dc35acc93c9",
-    "ЛР4/Отчет2_ЛР4.pdf": "33bc151b7dfced95f62dd93d9938e8d609898484d9f8490ab6c581ec272374b1"
+    "ЛР4/content.json": "c79fbe8d44790c4205e43a812eaaf8c765c438f15644ded70fb78aefcdc80202",
+    "ЛР4/text.docx": "b63fc5b9b8f79626bf18fe33e4b3a027fe379fd4dc7ba6d98529938bca4188d7",
+    "ЛР4/Отчет2_ЛР4.docx": "1f06dd766d107174fdfd74267292ef0d7eb5d35896042666116eba55368ab9a7",
+    "ЛР4/Отчет2_ЛР4.pdf": "bde9e0b071ebba4dc54cd4e0ba4fbdee2312a35421c420a773f30aabc764987c"
   },
   "artifacts": [
     "ЛР4/_figma/README.md",

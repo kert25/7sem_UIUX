@@ -1,0 +1,76 @@
+{
+  "schema_version": 4,
+  "lab": 5,
+  "report_number": 5,
+  "status": "passed",
+  "checked_at": "2026-12-01T12:03:33Z",
+  "checks": [
+    "content_references",
+    "artifacts",
+    "report_docx",
+    "report_pdf",
+    "text_docx",
+    "report_structure",
+    "execution_evidence",
+    "evidence_binding"
+  ],
+  "warnings": [
+    "labs.5.commands.report_check не задан: смысловые проверки проекта (числа в тексте, порядок формул) не выполнялись"
+  ],
+  "files": [
+    "ЛР5/Отчет2_ЛР5.docx",
+    "ЛР5/Отчет2_ЛР5.pdf",
+    "ЛР5/text.docx"
+  ],
+  "sha256": {
+    "_context_dronova.json": "783714614bbcb0f88ae970d89f773e6fb8599fd3097bf94aa139f02668b8f47c",
+    "ЛР5/content.json": "5b2cd792144179344671e49ce928f0bbe8a56d0e21c7aa5976766ae5f2c4fdd6",
+    "ЛР5/text.docx": "a3ecdceb09acd79cb1f39083e9660bb7f1dff6d144bfe0f8b34b89a16f717f42",
+    "ЛР5/Отчет2_ЛР5.docx": "2b7a94b79c88dc19004088dff9efeb20147d4fbb088f405d99b58d6ac824f1b2",
+    "ЛР5/Отчет2_ЛР5.pdf": "5c9229ab472e7cb6205d31cc8400206b4d379fe849ca742416e87bb8eeedc062"
+  },
+  "artifacts": [
+    "ЛР5/_shots/m_catalog.png",
+    "ЛР5/_shots/m_constructor.png",
+    "ЛР5/_shots/m_home.png",
+    "ЛР5/content_text.json",
+    "ЛР5/doc.css",
+    "ЛР5/mobile.html",
+    "ЛР5/pairs.html",
+    "ЛР5/screenshots/02_style.png",
+    "ЛР5/screenshots/03_wire_home.png",
+    "ЛР5/screenshots/04_wire_constructor.png",
+    "ЛР5/screenshots/06_home_1.png",
+    "ЛР5/screenshots/06_home_2.png",
+    "ЛР5/screenshots/07_catalog.png",
+    "ЛР5/screenshots/08_catalog_filters.png",
+    "ЛР5/screenshots/09_constructor.png",
+    "ЛР5/screenshots/11_delivery_1.png",
+    "ЛР5/screenshots/11_delivery_2.png",
+    "ЛР5/screenshots/12_wedding_1.png",
+    "ЛР5/screenshots/12_wedding_2.png",
+    "ЛР5/screenshots/13_florist_1.png",
+    "ЛР5/screenshots/13_florist_2.png",
+    "ЛР5/screenshots/14_pairs.png",
+    "ЛР5/screenshots/15_mobile.png",
+    "ЛР5/screenshots/16_structure.png",
+    "ЛР5/structure.html",
+    "ЛР5/Отчет_ЛР5.docx",
+    "ЛР5/Отчет_ЛР5.pdf",
+    "ЛР5/методичка.docx"
+  ],
+  "evidence": [],
+  "gate": {
+    "min_sections": 3,
+    "min_paragraphs": 2,
+    "min_text_chars": 300,
+    "min_tables": 0,
+    "min_text_pairs": 6,
+    "min_answer_chars": 200
+  },
+  "report_size": {
+    "min_pages": 2,
+    "max_pages": null
+  },
+  "report_check": null
+}

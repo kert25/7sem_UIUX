@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Логическая и физическая структура — Флёр</title>
+<link rel="stylesheet" href="doc.css">
+<style>
+  .two-col { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: start; }
+  .col-head { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: var(--terra); font-weight: 700; margin-bottom: 4px; }
+  .col-note { font-size: 11.5px; color: var(--muted); margin: 0 0 14px; }
+  .lvl0 { border: 2px solid var(--green); border-radius: 12px; background: #fff; padding: 10px 16px; text-align: center; width: 240px; margin: 0 auto; }
+  .lvl0 b { font-family: Georgia, serif; font-size: 16px; display: block; }
+  .lvl0 span { font-size: 10.5px; color: var(--muted); }
+  .stem { width: 1px; height: 20px; background: var(--line); margin: 0 auto; }
+  .lvl1 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 10px; position: relative; padding-top: 20px; }
+  .lvl1::before { content: ""; position: absolute; top: 0; left: 10%; right: 10%; height: 1px; background: var(--line); }
+  .node { position: relative; border: 1px solid var(--line); border-radius: 10px; background: #fff; padding: 10px 10px 8px; }
+  .node::before { content: ""; position: absolute; top: -20px; left: 50%; width: 1px; height: 20px; background: var(--line); }
+  .node b { font-family: Georgia, serif; font-size: 13px; display: block; margin-bottom: 4px; }
+  .node span { font-size: 10.5px; color: #4a443b; display: block; line-height: 1.4; }
+  .node code { font-family: Consolas, monospace; font-size: 9.5px; color: var(--muted); }
+  .files { border: 1px solid var(--line); border-radius: 12px; background: #fff; padding: 14px 16px; font-family: Consolas, monospace; font-size: 11.5px; line-height: 1.9; }
+  .files .d { color: var(--terra); }
+  .files .c { color: var(--muted); }
+  .files i { font-style: normal; color: var(--muted); font-size: 10.5px; }
+  table.map { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 11.5px; }
+  table.map th, table.map td { border: 1px solid var(--line); padding: 7px 10px; text-align: left; background: #fff; }
+  table.map th { background: var(--soft); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); }
+  table.map td code { font-family: Consolas, monospace; font-size: 10.5px; }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="doc-head">
+    <div>
+      <div class="kicker">Практическая работа № 5 · дизайн макета</div>
+      <h1>Логическая и физическая структура сайта</h1>
+    </div>
+    <div class="meta">«Флёр», цветочная мастерская, Тула<br>6 разделов, два уровня вложенности<br>Вариант 9</div>
+  </div>
+
+  <div class="two-col">
+    <div>
+      <div class="col-head">Логическая структура</div>
+      <p class="col-note">То, что видит покупатель: один корневой раздел и пять равноправных ветвей в главном меню.</p>
+      <div class="lvl0"><b>Главная</b><span>точка входа, витрина</span></div>
+      <div class="stem"></div>
+      <div class="lvl1">
+        <div class="node"><b>Каталог</b><span>готовые букеты, повод, цветы, цена</span><code>/catalog</code></div>
+        <div class="node"><b>Конструктор</b><span>цветы, упаковка, дополнения, итог</span><code>/constructor</code></div>
+        <div class="node"><b>Свадебные</b><span>коллекции, комплекты, подбор</span><code>/wedding</code></div>
+        <div class="node"><b>Флорист</b><span>услуги, подписка, запись</span><code>/florist</code></div>
+        <div class="node"><b>Доставка</b><span>дата, адрес, тарифы, вопросы</span><code>/delivery</code></div>
+      </div>
+      <div class="shared" style="margin-top:20px">
+        <b>Правило</b>
+        <span style="font-size:11.5px;color:#4a443b">С каждой страницы до любой другой — не больше двух переходов: хедер и подвал повторяются, поэтому покупатель не теряет ориентацию.</span>
+      </div>
+    </div>
+
+    <div>
+      <div class="col-head">Физическая структура</div>
+      <p class="col-note">То, как файлы лежат на диске: все страницы в одном каталоге, общие стили и скрипт отдельными файлами.</p>
+      <div class="files">
+        <span class="d">site/</span><br>
+        ├── index.html <i>главная</i><br>
+        ├── catalog.html <i>каталог</i><br>
+        ├── constructor.html <i>конструктор</i><br>
+        ├── wedding.html <i>свадебные</i><br>
+        ├── florist.html <i>флорист</i><br>
+        ├── delivery.html <i>доставка</i><br>
+        ├── site.css <i>общие стили</i><br>
+        └── site.js <i>слайдер, фильтры, конструктор</i>
+      </div>
+      <div class="shared" style="margin-top:20px">
+        <b>Почему так</b>
+        <span style="font-size:11.5px;color:#4a443b">Плоская структура: адреса короткие, вложенность логическая и физическая совпадает, поэтому при добавлении раздела не придётся менять ссылки.</span>
+      </div>
+    </div>
+  </div>
+
+  <h2 class="sec">Соответствие разделов и адресов</h2>
+  <table class="map">
+    <tr><th>Уровень</th><th>Логический раздел</th><th>Адрес</th><th>Файл</th><th>Что решает покупатель</th></tr>
+    <tr><td>0</td><td>Главная</td><td><code>/</code></td><td><code>index.html</code></td><td>с чего начать выбор</td></tr>
+    <tr><td>1</td><td>Каталог</td><td><code>/catalog</code></td><td><code>catalog.html</code></td><td>что купить готовое</td></tr>
+    <tr><td>1</td><td>Конструктор</td><td><code>/constructor</code></td><td><code>constructor.html</code></td><td>из чего собрать свой букет</td></tr>
+    <tr><td>1</td><td>Свадебные</td><td><code>/wedding</code></td><td><code>wedding.html</code></td><td>что подойдёт к дате и бюджету</td></tr>
+    <tr><td>1</td><td>Флорист</td><td><code>/florist</code></td><td><code>florist.html</code></td><td>кто соберёт и оформит</td></tr>
+    <tr><td>1</td><td>Доставка</td><td><code>/delivery</code></td><td><code>delivery.html</code></td><td>когда и куда привезут</td></tr>
+  </table>
+</div>
+</body>
+</html>

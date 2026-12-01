@@ -3,7 +3,7 @@
   "lab": 8,
   "report_number": 8,
   "status": "passed",
-  "checked_at": "2026-12-01T12:45:54Z",
+  "checked_at": "2026-12-01T12:47:31Z",
   "checks": [
     "content_references",
     "artifacts",
@@ -24,10 +24,10 @@
   ],
   "sha256": {
     "_context_dronova.json": "783714614bbcb0f88ae970d89f773e6fb8599fd3097bf94aa139f02668b8f47c",
-    "ЛР8/content.json": "f7c75c3605d10c12c4152bcd6004ce58ea2c132cf53bf6e5f8ac44e565fc0573",
+    "ЛР8/content.json": "726217b343ef1f3869cece5be1ed04d0b7abcde5ba62b0677fce1d0c14d77b9d",
     "ЛР8/text.docx": "35717983e7e0743c4829a155e983e3d8ed264f126c5f3430ee47347ddb694cc0",
-    "ЛР8/Отчет2_ЛР8.docx": "325717d1d606203756e487d709782b6cb8a4dd50ae5b961d934da294e859f413",
-    "ЛР8/Отчет2_ЛР8.pdf": "68767912e9b6a7de26e1172b4671375e6e30537d7d941ac79525e71e6237182f"
+    "ЛР8/Отчет2_ЛР8.docx": "9c125a7bfcf291f8046c18f6db50174c0113309852a2908196088886089ca5f9",
+    "ЛР8/Отчет2_ЛР8.pdf": "05713457b95aa91e7ccd04f276dd53ed96840aa9af4e900d0e6ff412bccbd246"
   },
   "artifacts": [
     "ЛР8/content_text.json",

@@ -3,7 +3,7 @@
   "lab": 9,
   "report_number": 9,
   "status": "passed",
-  "checked_at": "2026-12-01T12:45:16Z",
+  "checked_at": "2026-12-01T12:45:55Z",
   "checks": [
     "content_references",
     "artifacts",
@@ -24,7 +24,7 @@
   ],
   "sha256": {
     "_context_dronova.json": "783714614bbcb0f88ae970d89f773e6fb8599fd3097bf94aa139f02668b8f47c",
-    "ЛР9/content.json": "cfec343a7aed436cbda2faf50ee5f0dbb70314a4f3ebb91362d37a3383c3d439",
+    "ЛР9/content.json": "81ae711f3276dd38a4a75608324e61ae55d3f6ce9f799a4b1ae31789a0dcd476",
     "ЛР9/text.docx": "40e336a2ab4ecd658b45123d9d3229d10f4e1d842a9938029e10ed264270bc01",
     "ЛР9/Отчет2_ЛР9.docx": "8e078908f4576993292ee914312933b9f426bc787bad060acb9c33594a3f2379",
     "ЛР9/Отчет2_ЛР9.pdf": "e17bcd9a355d715b814faa483059773c64bc96970bf4fad60ceb84fa2de7f99d"

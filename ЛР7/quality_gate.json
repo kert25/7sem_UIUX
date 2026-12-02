@@ -3,7 +3,7 @@
   "lab": 7,
   "report_number": 7,
   "status": "passed",
-  "checked_at": "2026-12-01T12:35:42Z",
+  "checked_at": "2026-12-02T11:09:20Z",
   "checks": [
     "content_references",
     "artifacts",
@@ -24,10 +24,10 @@
   ],
   "sha256": {
     "_context_dronova.json": "783714614bbcb0f88ae970d89f773e6fb8599fd3097bf94aa139f02668b8f47c",
-    "ЛР7/content.json": "f92193cec4b581f15d2e9002c77c92a0a293c75146fdbf3c43a6394081222863",
+    "ЛР7/content.json": "d3fe51e0445148232adf865fd09bebc00460516db70415dfb63eb697d1c9d540",
     "ЛР7/text.docx": "2d8fca109bbd39e87349877c8f82c94b5e8c4beed3820b0594b934d19e3898bf",
-    "ЛР7/Отчет2_ЛР7.docx": "980c5b9b8bda2e45644673797009380c3e317535e01dad46174217e55e9241c3",
-    "ЛР7/Отчет2_ЛР7.pdf": "aa8f88bf8251c10077a47a48464a5e57b1649b8bbc46f9698c24698e3b055185"
+    "ЛР7/Отчет2_ЛР7.docx": "7c4c717e239a2684fdeb96b8ab6e320b4b6a107990ed001fd108fa3dabc74860",
+    "ЛР7/Отчет2_ЛР7.pdf": "b32241c460fc0d54ef41f1d52e6e0dcd4f206015ce3b3cb0458f6646108a4387"
   },
   "artifacts": [
     "ЛР7/auth.html",
@@ -56,6 +56,8 @@
     "ЛР7/screenshots/08_mobile_menu.png",
     "ЛР7/screenshots/09_delivery.png",
     "ЛР7/screenshots/10_mobile_board.png",
+    "ЛР7/screenshots/11_wedding.png",
+    "ЛР7/screenshots/12_florist.png",
     "ЛР7/site.css",
     "ЛР7/site.js",
     "ЛР7/wedding.html",
